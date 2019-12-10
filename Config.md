@@ -10,7 +10,7 @@ To create your default config:
 ````
 new Config.Builder().add([String], [Object]).build();
 ````
-You can repeat `.add()` as many times as you need. The `Object` passed here can be any type, though most non-primitive classes will be converted to `Map<String, Object>`s during runtime. You would get these objects using `[Config].getSubConfig([String])`, and they will work as `Config` objects.
+You can repeat `[Config.Builder].add(...)` as many times as you need. The `Object` passed here can be any type, though most non-primitive classes will be converted to `Map<String, Object>`s during runtime. You would get these objects using `[Config].getSubConfig([String])`, and they will work as `Config` objects.
 ## Using your Config
 During the game, you can get current values for your config with `ConfigManager.INSTANCE.getConfig([Identifier])`. You can call `[ConfigManager].set(...)` again to change the internal values. Use `[ConfigManager].refresh([Identifier])` to read from the file into the `ConfigManager`, and `[ConfigManager].write([Identifier])` to write the Config into the file.
 
