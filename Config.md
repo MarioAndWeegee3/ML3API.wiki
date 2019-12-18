@@ -8,7 +8,7 @@ Here, you pass the _default_ values for your config. This should happen before a
 
 To create your default config:
 ````
-new Config.Builder().add([String], [Object]).build();
+new ConfigBuilder().add([String], [Object]).build();
 ````
 You can repeat `[Config.Builder].add(...)` as many times as you need. The `Object` passed here can be any type, though most non-primitive classes will be converted to `Map<String, Object>`s during runtime. You would get these objects using `[Config].getSubConfig([String])`, and they will work as `Config` objects.
 ## Using your Config
